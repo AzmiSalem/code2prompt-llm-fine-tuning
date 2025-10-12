@@ -141,10 +141,3 @@ pip install openai beautifulsoup4 requests
 ## License
 
 MIT License - see LICENSE file for details.
-
-## Acknowledgments
-
-- **Edoh Dataset**: Original research dataset for code generation
-- **Manim Community**: Mathematical animation library and documentation
-- **Hugging Face**: Model hosting and training infrastructure
-- **LoRA Paper**: Efficient fine-tuning methodology
